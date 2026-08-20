@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">PHP Profiling article cover</title>
+  <desc id="desc">Editorial cover with the article title and a terminal-style excerpt of verified benchmark results.</desc>
+
+  <rect width="1000" height="420" fill="#f4f1e9"/>
+  <rect width="1000" height="10" fill="#777bb4"/>
+
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#171717">
+    <text x="62" y="70" font-family="Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="2.4" fill="#68645d">PERFORMANCE / PHP</text>
+    <text x="58" y="164" font-size="78" font-weight="750" letter-spacing="-3">PHP</text>
+    <text x="58" y="240" font-size="78" font-weight="750" letter-spacing="-3">PROFILING</text>
+    <text x="62" y="290" font-size="22" font-weight="400" fill="#494640">What the numbers actually tell us</text>
+    <rect x="62" y="335" width="494" height="2" fill="#777bb4"/>
+    <text x="62" y="370" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.1" fill="#68645d">PROFILE / HYPOTHESIS / VERIFY / BENCHMARK</text>
+  </g>
+
+  <g transform="translate(610 55)">
+    <rect width="330" height="310" fill="#17191f"/>
+    <rect width="330" height="44" fill="#23262e"/>
+    <rect x="20" y="18" width="8" height="8" fill="#777bb4"/>
+    <text x="42" y="28" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" fill="#d9d8d3">benchmark.txt</text>
+
+    <g font-family="Menlo, Monaco, Consolas, monospace" font-size="13">
+      <text x="20" y="77" fill="#8f96a3">MODE</text>
+      <text x="142" y="77" fill="#8f96a3">TIME</text>
+      <text x="242" y="77" fill="#8f96a3">PEAK</text>
+      <line x1="20" y1="89" x2="310" y2="89" stroke="#3b3f49" stroke-width="1"/>
+
+      <text x="20" y="121" fill="#f0efe9">baseline</text>
+      <text x="142" y="121" fill="#f0efe9">0.178650s</text>
+      <text x="242" y="121" fill="#f0efe9">24.45M</text>
+
+      <text x="20" y="153" fill="#f0efe9">set</text>
+      <text x="142" y="153" fill="#f0efe9">0.183060s</text>
+      <text x="242" y="153" fill="#efaa62">11.60M</text>
+
+      <line x1="20" y1="177" x2="310" y2="177" stroke="#3b3f49" stroke-width="1"/>
+      <text x="20" y="209" fill="#8f96a3">strict output</text>
+      <text x="242" y="209" fill="#a6c98d">MATCH</text>
+
+      <text x="20" y="241" fill="#8f96a3">speedup</text>
+      <text x="218" y="241" fill="#efaa62">NOT PROVEN</text>
+
+      <text x="20" y="282" font-size="11" fill="#777bb4">shape mode excluded: different policy</text>
+    </g>
+  </g>
+</svg>

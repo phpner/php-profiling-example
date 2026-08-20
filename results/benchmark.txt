@@ -1,0 +1,17 @@
+PHP email-normalization benchmark
+=================================
+Generated: 2026-08-20T07:34:23+00:00
+Environment: PHP 8.5.9, Darwin arm64, memory_limit=512M, OPcache CLI=off, JIT=disable, Xdebug=not loaded
+Fixture: 200,000 rows (100,000 unique valid, 40,000 duplicate valid, 20,000 empty, 20,000 invalid, 20,000 simple-shape-only)
+Protocol: 1 warmup(s), 10 measured run(s), isolated processes, rotating order
+
+Mode                            Median time       Median peak delta  Output rows
+----------------------------------------------------------------------------------
+Array unique + filter           0.178650 s               24.45 MiB      100,000
+  range                     0.169635–0.183735 s    24.45 MiB–24.45 MiB
+Set + filter                    0.183060 s               11.60 MiB      100,000
+  range                     0.178105–0.189811 s    11.60 MiB–11.60 MiB
+Set + simple shape              0.039487 s               11.60 MiB      120,000
+  range                     0.037182–0.043289 s    11.60 MiB–11.60 MiB
+
+Baseline and set output are equivalent. Simple-shape output is deliberately not equivalent.

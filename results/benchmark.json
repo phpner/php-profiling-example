@@ -1,0 +1,205 @@
+{
+    "generated_at": "2026-08-20T07:34:23+00:00",
+    "environment": {
+        "php_version": "8.5.9",
+        "os": "Darwin",
+        "architecture": "arm64",
+        "memory_limit": "512M",
+        "opcache_enable_cli": "off",
+        "jit": "disable",
+        "xdebug_loaded": false
+    },
+    "fixture": {
+        "total": 200000,
+        "unique_valid": 100000,
+        "duplicate_valid": 40000,
+        "empty": 20000,
+        "invalid": 20000,
+        "simple_shape_only": 20000
+    },
+    "protocol": {
+        "iterations": 10,
+        "warmups": 1,
+        "isolated_processes": true,
+        "rotating_order": true,
+        "fixture_generation_timed": false,
+        "fixture_memory_included": false
+    },
+    "comparability": {
+        "baseline_vs_set": "equivalent output verified by row count and SHA-256 checksum",
+        "shape": "not equivalent: deliberately looser validation policy"
+    },
+    "results": {
+        "baseline": {
+            "label": "Array unique + filter",
+            "semantics": "strict_filter",
+            "output_rows": 100000,
+            "checksum": "13c06cde2a1567e2534e6108fb52022525ed338d4bd0fed8eab66c64d85633d1",
+            "elapsed_seconds": {
+                "median": 0.1786500835,
+                "min": 0.169634833,
+                "max": 0.183735375,
+                "samples": [
+                    0.182400791,
+                    0.169634833,
+                    0.178066792,
+                    0.183735375,
+                    0.1780285,
+                    0.179149083,
+                    0.175504,
+                    0.183485458,
+                    0.178151084,
+                    0.182414791
+                ]
+            },
+            "peak_delta_bytes": {
+                "median": 25635760,
+                "min": 25635760,
+                "max": 25635760,
+                "samples": [
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760,
+                    25635760
+                ]
+            },
+            "current_delta_bytes": {
+                "median": 6921672,
+                "min": 6921672,
+                "max": 6921672,
+                "samples": [
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672
+                ]
+            }
+        },
+        "set": {
+            "label": "Set + filter",
+            "semantics": "strict_filter",
+            "output_rows": 100000,
+            "checksum": "13c06cde2a1567e2534e6108fb52022525ed338d4bd0fed8eab66c64d85633d1",
+            "elapsed_seconds": {
+                "median": 0.183059604,
+                "min": 0.178105459,
+                "max": 0.189811125,
+                "samples": [
+                    0.182135291,
+                    0.185549292,
+                    0.188607667,
+                    0.186563167,
+                    0.180330583,
+                    0.178105459,
+                    0.189811125,
+                    0.183983917,
+                    0.181939208,
+                    0.180991792
+                ]
+            },
+            "peak_delta_bytes": {
+                "median": 12165016,
+                "min": 12165016,
+                "max": 12165016,
+                "samples": [
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016
+                ]
+            },
+            "current_delta_bytes": {
+                "median": 6921672,
+                "min": 6921672,
+                "max": 6921672,
+                "samples": [
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672
+                ]
+            }
+        },
+        "shape": {
+            "label": "Set + simple shape",
+            "semantics": "simple_shape",
+            "output_rows": 120000,
+            "checksum": "cff9940282d1515ad035b03d141be46016052d935f737c74c644751a9250db1b",
+            "elapsed_seconds": {
+                "median": 0.039486875500000004,
+                "min": 0.037182125,
+                "max": 0.043288958,
+                "samples": [
+                    0.039735792,
+                    0.0387515,
+                    0.043288958,
+                    0.041076583,
+                    0.037182125,
+                    0.039237959,
+                    0.038797791,
+                    0.0399645,
+                    0.038698542,
+                    0.042557041
+                ]
+            },
+            "peak_delta_bytes": {
+                "median": 12165016,
+                "min": 12165016,
+                "max": 12165016,
+                "samples": [
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016,
+                    12165016
+                ]
+            },
+            "current_delta_bytes": {
+                "median": 6921672,
+                "min": 6921672,
+                "max": 6921672,
+                "samples": [
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672,
+                    6921672
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "name": "phpner/php-profiling-example",
+    "description": "Reproducible PHP email-normalization profiling and benchmarking example",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Phpner\\Profiling\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --do-not-cache-result",
+        "bench": "php bin/run_benchmarks.php",
+        "bench:record": "php bin/run_benchmarks.php --write"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

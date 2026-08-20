@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Recorded PHP benchmark output</title>
+  <desc id="desc">The committed benchmark output showing median time, incremental peak memory, ranges, and output row counts for three implementations.</desc>
+
+  <rect width="1200" height="620" fill="#111318"/>
+  <rect width="1200" height="58" fill="#1c2027"/>
+  <rect x="28" y="25" width="8" height="8" fill="#777bb4"/>
+  <text x="52" y="35" font-family="Menlo, Monaco, Consolas, monospace" font-size="15" fill="#b7bdc8">php-profiling-example / results / benchmark.txt</text>
+
+  <g font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#d8dee9" xml:space="preserve">
+    <text x="36" y="94">PHP email-normalization benchmark</text>
+    <text x="36" y="120" fill="#777bb4">=================================</text>
+    <text x="36" y="146" fill="#9ba3af">Generated: 2026-08-20T07:34:23+00:00</text>
+    <text x="36" y="172" fill="#9ba3af">Environment: PHP 8.5.9, Darwin arm64, memory_limit=512M, OPcache CLI=off, JIT=disable, Xdebug=not loaded</text>
+    <text x="36" y="198" fill="#9ba3af">Fixture: 200,000 rows (100,000 unique valid, 40,000 duplicate valid,</text>
+    <text x="36" y="224" fill="#9ba3af">         20,000 empty, 20,000 invalid, 20,000 simple-shape-only)</text>
+    <text x="36" y="250" fill="#9ba3af">Protocol: 1 warmup(s), 10 measured run(s), isolated processes, rotating order</text>
+
+    <text x="36" y="302">Mode                            Median time       Median peak delta  Output rows</text>
+    <text x="36" y="328" fill="#777bb4">----------------------------------------------------------------------------------</text>
+    <text x="36" y="354">Array unique + filter           0.178650 s               24.45 MiB      100,000</text>
+    <text x="36" y="380" fill="#9ba3af">  range                     0.169635–0.183735 s    24.45 MiB–24.45 MiB</text>
+    <text x="36" y="406">Set + filter                    0.183060 s               11.60 MiB      100,000</text>
+    <text x="36" y="432" fill="#9ba3af">  range                     0.178105–0.189811 s    11.60 MiB–11.60 MiB</text>
+    <text x="36" y="458">Set + simple shape              0.039487 s               11.60 MiB      120,000</text>
+    <text x="36" y="484" fill="#9ba3af">  range                     0.037182–0.043289 s    11.60 MiB–11.60 MiB</text>
+
+    <text x="36" y="536" fill="#a6c98d">Baseline and set output are equivalent.</text>
+    <text x="36" y="562" fill="#efaa62">Simple-shape output is deliberately not equivalent.</text>
+  </g>
+</svg>
